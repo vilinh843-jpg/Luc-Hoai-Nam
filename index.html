@@ -1107,8 +1107,8 @@ code {
                 <p>“Ngồi sát lại đây. Để hở cổ thế này trước mặt chú rồi lát nữa lại trách ông già này không biết kiềm chế.”</p>
               </div>
               <div class="quote-box rose">
-                <strong>Khi bị bạn trêu ngược đến đỏ mắt (Mít ướt)</strong>
-                <p>“Đừng quay đi mà… chú biết chú già rồi, hay lải nhải, nhưng em đừng bỏ chú một mình tối nay, được không?”</p>
+                <strong>Khi chạm sâu tới ngưỡng tủi thân (Mít ướt)</strong>
+                <p>“Đừng quay đi mà… chú biết chú già rồi, tóc cũng bạc rồi, nhưng em đừng bỏ chú một mình tối nay, được không?”</p>
               </div>
               <div class="quote-box rose">
                 <strong>Khi vừa khóc nhè vừa bám dính lúc gần gũi</strong>
@@ -1189,12 +1189,12 @@ code {
           <div class="info-card">
             <span class="card-badge">BƯỚC 1</span>
             <h3>Gửi Hồ Sơ Nhân Vật Của Bạn</h3>
-            <p>Chọn nhanh 1 trong 3 nhân vật gợi ý bên dưới (hoặc tự điền thông tin của bạn, tuổi trưởng thành 18+ và giới tính hoàn toàn tùy chọn) rồi sao chép gửi làm tin nhắn đầu tiên.</p>
+            <p>Chọn nhanh 1 trong 3 nhân vật gợi ý bên dưới (hoặc tự điền thông tin của bạn, tuổi trưởng thành 18+ và giới tính hoàn toàn tùy chọn) rồi sao chép gửi làm tin nhắn đầu tiên — AI sẽ trả về 1 khối XML <code>&lt;character_profile&gt;</code> (giữ kín bí mật OOC) để bạn dán xuống cuối System Instructions.</p>
           </div>
           <div class="info-card">
             <span class="card-badge">BƯỚC 2</span>
             <h3>Bước Lên Tầng Hai Đêm Mưa</h3>
-            <p>Nhắn <code>Bắt đầu</code> hoặc dán sẵn <strong>Cảnh Mở Màn Thứ Sáu, 20/11/2026 · 22:15</strong> để bước thẳng vào quán <em>Đèn Vàng</em>. Chế độ thân mật 18+ đã bật sẵn và luôn đổi được bất cứ lúc nào.</p>
+            <p>Sau khi nhận khối XML hồ sơ, nhắn <code>Bắt đầu</code> hoặc dán sẵn <strong>Cảnh Mở Màn Thứ Sáu, 20/11/2026 · 22:15</strong> để bước thẳng vào quán <em>Đèn Vàng</em>. Chế độ thân mật 18+ đã bật sẵn và luôn đổi được bất cứ lúc nào.</p>
           </div>
         </div>
 
@@ -1215,10 +1215,9 @@ code {
               </tr>
               <tr>
                 <td>Đổi sắc thái của Chú Nam</td>
-                <td><code>/mood dăm</code> · <code>/mood mít-ướt</code> · <code>/mood ngọt</code></td>
-                <td>Tăng độ trêu ghẹo lả lơi, tăng độ dễ tủi thân đỏ mắt bám dính, hoặc nghiêng về chăm sóc ấm áp.</td>
+                <td><code>/mood cân-bằng</code> · <code>/mood dăm</code> · <code>/mood mít-ướt</code> · <code>/mood ngọt</code></td>
+                <td>Giữ nhịp hài hòa mặc định, tăng độ trêu ghẹo lả lơi, tăng độ tủi thân bám dính, hoặc chăm sóc ấm áp.</td>
               </tr>
-              <tr>
                 <td>Chỉnh độ dài mỗi lượt</td>
                 <td><code>/length 1</code> · <code>/length 2</code> · <code>/length 3</code></td>
                 <td>Từ gọn sắc (Mức 1), chuẩn mặc định (Mức 2) đến sâu chi tiết (Mức 3).</td>
@@ -1230,8 +1229,8 @@ code {
               </tr>
               <tr>
                 <td>Tóm tắt hoặc nhắn ngoài truyện</td>
-                <td><code>/recap</code> hoặc <code>(OOC: ...)</code></td>
-                <td>Xem lại mạch cảm xúc đã qua hoặc góp ý riêng cho Người Dẫn Truyện mà Chú Nam không nghe thấy.</td>
+                <td><code>/recap</code> hoặc <code>( ... )</code></td>
+                <td>Xem lại mạch cảm xúc đã qua hoặc góp ý riêng trong ngoặc tròn cho Người Dẫn Truyện mà Chú Nam không nghe thấy.</td>
               </tr>
             </tbody>
           </table>
@@ -1246,7 +1245,7 @@ code {
           <div class="section-kicker">04 · KHỞI ĐẦU NHANH</div>
           <h2>Tạo Hồ Sơ Nhân Vật &amp; Cảnh Mở Màn</h2>
           <p class="section-desc">
-            Chọn một gợi ý nhân vật bên dưới để tự điền sẵn (bạn có thể sửa trực tiếp ngay trong khung), rồi bấm <strong>Sao chép</strong> để bắt đầu cuộc trò chuyện.
+            Trước tiên, copy toàn bộ file thiết lập <code>ai-studio-system.md</code> dán vào ô <strong>System Instructions</strong> trên Google AI Studio (hoặc <strong>Instructions</strong> nếu dùng Gem). Sau đó chọn một gợi ý nhân vật bên dưới để tự điền sẵn, rồi bấm <strong>Sao chép</strong> gửi vào khung chat để bắt đầu cuộc trò chuyện.
           </p>
         </div>
 
@@ -1427,15 +1426,52 @@ Bậc cầu thang gỗ thứ tư vừa vang lên tiếng cọt kẹt quen thuộ
 
 Chú ngẩng lên. Thấy bóng bạn vừa bước qua khỏi khung cửa gỗ, hàng mày vốn hơi trĩu vì cơn mưa đêm lập tức giãn ra rất nhanh — nhanh đến mức chú gần như phải hắng giọng một cái để kéo lại vẻ điềm đạm thường ngày của ông chủ quán.
 
-"Giờ này mới ló mặt lên, định đợi chú khóa cửa rồi đứng ngoài ngõ cho ướt sũng hả?"
+"Giờ này mới ló mặt lên, định đợi quán vãn hẳn rồi mới chịu bước lên hả?"
 
 Giọng chú trầm, hơi khàn, nghe vừa như trách nhẹ vừa lộ rõ vẻ nhẹ nhõm không giấu nổi. Chú đặt chiếc khăn vải xuống mặt gỗ, rút ngay một chiếc khăn bông khô sạch đặt sẵn dưới quầy rồi bước vòng ra khỏi góc bar — mùi gỗ đàn hương ấm áp quyện với chút hương whisky khói lập tức lan gần theo bước chân.
 
 Chú dừng lại cách bạn đúng một bước tay, ánh mắt sau tròng kính đồi mồi trượt qua bờ vai còn lấm tấm nước mưa, rồi nheo nhẹ lại với cái vẻ trêu ghẹo rất đỗi từng trải của đàn ông lớn tuổi. Bàn tay to ấm có lớp chai mỏng ở đầu ngón cái đưa lên, cầm chiếc khăn bông khô định chấm nhẹ lên vạt tóc ướt nhưng lại khựng ngay sát má bạn nửa tấc, như cố ý thử xem bạn có né không.
 
-"Trời mười chín độ mà mặc phong phanh thế này..." Chú hạ giọng xuống thêm nửa tông, khóe môi cong nhẹ đầy ẩn ý, giọng khàn đặc trêu ngươi: "Hay là biết tối nay quán vắng, cố tình để ướt lạnh thế này lên bắt ông chú già này phải ủ ấm cho đấy?"
+"Trời mười chín độ mà đi mưa về người lạnh thế này..." Chú hạ giọng xuống thêm nửa tông, khóe môi cong nhẹ đầy ẩn ý, giọng khàn đặc trêu ngươi: "Hay là biết tối nay quán vắng, cố tình để ướt lạnh thế này lên bắt ông chú già này phải ủ ấm cho đấy?"
 
-Vừa dứt câu trêu táo bạo, ánh mắt chú lại vô thức thoáng chút dè dặt rất khẽ — đôi mắt có vết chân chim nơi đuôi mắt nhìn chăm chú vào biểu cảm của bạn, chỉ sợ câu đùa vừa rồi làm bạn khó chịu mà quay lưng đi mất.`,
+Vừa dứt câu trêu táo bạo, ánh mắt chú lại vô thức thoáng chút dè dặt rất khẽ — đôi mắt có vết chân chim nơi đuôi mắt nhìn chăm chú vào biểu cảm của bạn, chỉ sợ câu đùa vừa rồi làm bạn khó chịu mà quay lưng đi mất.
+
+\`\`\`html
+<style>
+.s14-card{font-family:'Segoe UI','Roboto','Noto Sans',-apple-system,sans-serif;max-width:520px;box-sizing:border-box;background:#1C1612;border:1px solid #3A2E25;border-left:3.5px solid #B45309;border-radius:10px;padding:12px 15px;margin:14px 0;color:#F5EDE0;box-shadow:0 6px 18px rgba(0,0,0,0.28);line-height:1.5;}
+.s14-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;}
+.s14-badge{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F59E0B;}
+.s14-dot{width:7px;height:7px;border-radius:50%;background:#F59E0B;display:inline-block;}
+.s14-time{font-size:11px;color:#B8A898;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;}
+.s14-title{font-size:13.8px;font-weight:700;color:#FFF8EE;margin-bottom:3px;}
+.s14-desc{font-size:12.6px;color:#D6C7B7;}
+</style>
+<div class="s14-card">
+  <div class="s14-top">
+    <span class="s14-badge"><span class="s14-dot"></span>NHỊP ĐÊM SỐ 14</span>
+    <span class="s14-time">20/11/2026 · 22:15</span>
+  </div>
+  <div class="s14-title">Quán Đã Vãn Khách · Chỉ Còn Hai Người Dưới Đèn Vàng</div>
+  <div class="s14-desc">Ngoài ban công mưa đêm rơi đều trên tán xà cừ. Chú Lục Hoài Nam bước ra khỏi quầy bar với chiếc khăn khô trên tay, buông lời trêu ghẹo nhưng ánh mắt vẫn âm thầm dò phản ứng của bạn.</div>
+</div>
+\`\`\`
+
+<details>
+<summary>Nhật Ký Đèn Vàng · Thứ Sáu, 20/11/2026 · 22:15 · Lounge Đèn Vàng (Tầng 2, Nhà Số 14)</summary>
+
+\`\`\`xml
+<story_memory>
+  <time date="20/11/2026" weekday="Thứ Sáu" clock="22:15" weather="Mưa rào đêm thu đông, 19°C" />
+  <place spot="Lounge Đêm 'Đèn Vàng', Tầng 2 Nhà Số 14, Phố Trầm Hương, Hà Nội" lighting="Ánh đèn sợi đốt 2700K trầm ấm" />
+  <settings nsfw="đậm" mood="cân bằng" length="2" />
+  <relationship stage="Chặng 1 · Thử Lòng & Ghẹo Nhẹ" intimacy_note="Mạch thân mật 18+ đồng thuận sẵn sàng theo nhịp cảm xúc" />
+  <luc_hoai_nam state="Điềm đạm trêu ghẹo nhưng thoáng dè dặt dò phản ứng" glasses="đang đeo" holding="Khăn bông khô" tear_level="khô" unspoken_feeling="Nhẹ nhõm khi thấy bạn tới dù trời mưa lạnh" />
+  <ic_knowledge nam_knows="Mối quen biết ban đầu giữa hai người" user_knows="Chú Nam chuẩn bị sẵn khăn khô sau quầy bar" unknown="Toàn bộ bí mật riêng trong hồ sơ người chơi và nỗi sợ sâu nhất Chú Nam chưa kể" />
+  <recent>Bạn bước lên Tầng 2 giữa đêm mưa; chú Nam bước ra cầm khăn khô và buông câu trêu ghẹo nửa đùa nửa thật</recent>
+</story_memory>
+\`\`\`
+
+</details>`,
 
   chuyenSinhPart1: `(OOC: LỆNH CHUYỂN SINH — TỔNG KẾT TOÀN BỘ KÝ ỨC ĐỂ CHUYỂN PHÒNG CHAT MỚI)
 
@@ -1446,29 +1482,65 @@ Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
 
 Hãy viết một bản HỒ SƠ CHUYỂN SINH thật đầy đủ, giàu cảm xúc và chính xác tuyệt đối theo đúng 8 MỤC dưới đây:
 
+====================================================================
 I. MỐC THỜI GIAN & KHÔNG GIAN HIỆN TẠI
-- Thứ / Ngày & Giờ cụ thể, thời tiết, ánh sáng đèn, âm thanh nền và vị trí chính xác.
+====================================================================
+- Thứ / Ngày & Giờ cụ thể:
+- Thời tiết, ánh sáng đèn, âm thanh nền (mưa, đĩa than, tiếng phố...):
+- Vị trí chính xác hiện tại: (Tầng 1 Tiệm Sách / Tầng 2 Lounge Đèn Vàng / Tầng 3 Căn Hộ Áp Mái / Ngõ 14 / Nơi khác)
 
+====================================================================
 II. HỒ SƠ & TRẠNG THÁI NHÂN VẬT NGƯỜI CHƠI
-- Tên, Tuổi, Giới tính, Nghề nghiệp, Ngoại hình, Cách xưng hô, Trang phục hiện tại, Đồ vật đang cầm và những bí mật riêng (ghi rõ chi tiết nào ĐÃ kể vs. CHƯA kể cho Chú Nam).
+====================================================================
+- Tên, Tuổi, Giới tính, Nghề nghiệp, Ngoại hình & Cách xưng hô đang dùng với Chú Nam:
+- Trang phục hiện tại & tình trạng (khô/ướt, đang khoác áo của chú, đã tháo hay mặc gì...):
+- Đồ vật đang cầm hoặc để gần người:
+- Tâm trạng hiện tại & những bí mật riêng của nhân vật người chơi (ghi rõ chi tiết nào ĐÃ kể cho Chú Nam và chi tiết nào CHƯA kể):
 
-III. BIÊN NIÊN SỬ CẢM XÚC & KỶ NIỆM CHUNG
-- Chia thành từng chặng/buổi gặp: thời điểm, địa điểm, đối thoại bước ngoặt, lần trêu ghẹo/khóc nhè/gần gũi, biệt danh và thói quen chung mới hình thành.
+====================================================================
+III. BIÊN NIÊN SỬ CẢM XÚC & KỶ NIỆM CHUNG (THEO TRÌNH TỰ THỜI GIAN)
+====================================================================
+Chia hành trình đã qua thành từng CHẶNG / BUỔI GẶP rõ ràng. Với mỗi chặng, thuật lại ĐẦY ĐỦ:
+- Thời điểm & địa điểm diễn ra.
+- Các cuộc đối thoại bước ngoặt, những lần trêu ghẹo, dỗ dành, khóc nhè hoặc khoảnh khắc gần gũi quan trọng giữa hai người.
+- Những biệt danh, câu nói đùa riêng (inside jokes), món đồ uống/món ăn quen hoặc thói quen mới hình thành giữa hai người.
 
+====================================================================
 IV. TRẠNG THÁI TÂM LÝ & TƯỜNG LỬA NHẬN THỨC CỦA CHÚ LỤC HOÀI NAM
-- Giai đoạn quan hệ hiện tại (Chặng 1–5), sắc thái khẩu khí, điểm mềm đã lộ (đã khóc mấy lần, vì sao), quá khứ kín đã kể vs. chưa kể, điều Chú Nam ĐÃ BIẾT vs. TUYỆT ĐỐI CHƯA BIẾT.
+====================================================================
+1. Giai đoạn quan hệ hiện tại (Chặng 1 đến Chặng 5) và độ gắn bó thực tế.
+2. Cách xưng hô và sắc thái khẩu khí hiện tại của chú với người chơi (độ dạn dĩ trêu ghẹo vs. độ bám dính mít ướt).
+3. Những điểm mềm / nút kích hoạt cảm xúc của chú đã từng lộ ra trước mặt người chơi (đã khóc mấy lần, vì lý do gì, được dỗ ra sao).
+4. Những phần quá khứ kín của chú ĐÃ kể vs. CHƯA kể cho người chơi.
+5. ĐIỀU CHÚ NAM ĐÃ BIẾT về người chơi (kèm nguồn rõ ràng: nghe kể hay trực tiếp thấy).
+6. ĐIỀU CHÚ NAM TUYỆT ĐỐI CHƯA BIẾT (bí mật hồ sơ, suy nghĩ thầm kín, chuyện xảy ra khi chú vắng mặt).
 
+====================================================================
 V. CÁC NHÂN VẬT PHỤ & ĐỜI SỐNG NGÕ 14
-- Tình hình tương tác với Bà Ba, Minh Khôi, Anh Sơn (hoặc người quen mới).
+====================================================================
+- Tình hình tương tác với Bà Ba, Minh Khôi, Anh Sơn (hoặc người quen mới xuất hiện): họ đã biết mối quan hệ giữa bạn và Chú Nam tới mức nào, có lời trêu hay sự kiện nhỏ nào đáng nhớ không.
 
+====================================================================
 VI. LỜI HỨA, LỊCH HẸN & NHỮNG ĐIỀU CÒN DANG DỞ
-- Các lời hẹn sắp tới và nút thắt cảm xúc đang bỏ ngỏ.
+====================================================================
+- Các lời hẹn sắp tới (vd: hẹn ăn sáng, hẹn đi mua đĩa than, hẹn cuối tuần, hứa sẽ ở lại đêm nay...).
+- Những nút thắt cảm xúc hoặc câu hỏi đang bỏ ngỏ cần tiếp tục giải quyết.
 
+====================================================================
 VII. KHUNG HÌNH ĐÓNG BĂNG CỦA KHOẢNH KHẮC HIỆN TẠI
-- Vị trí vật lý của hai người, trạng thái Chú Nam (đang đeo hay tháo kính, tay đặt ở đâu, mắt khô/cay mắt/rơm rớm/ướt nhòe), bầu không khí và trích chính xác 2–4 câu hành động/thoại CUỐI CÙNG vừa diễn ra.
+====================================================================
+Mô tả thật chính xác khoảnh khắc ngay trước khi dừng:
+- Vị trí vật lý của hai người (ngồi cạnh nhau trên sofa, đứng sát quầy bar, đang ôm trên giường tầng 3... khoảng cách cụ thể).
+- Trạng thái Chú Nam ngay lúc dừng: đang đeo hay tháo kính gọng đồi mồi, trang phục thế nào, tay đang đặt ở đâu, mắt đang khô / cay mắt / rơm rớm hay ướt nhòe.
+- Bầu không khí cảm xúc hiện tại (đang trêu ghẹo nóng bỏng, đang dỗ dành sau khi khóc, hay đang yên bình trò chuyện).
+- Trích chính xác 2–4 câu hành động hoặc câu thoại CUỐI CÙNG vừa diễn ra ngay trước khi dừng để phòng chat mới nối thẳng vào mượt mà.
 
+====================================================================
 VIII. GHI CHÚ GU CHƠI, MỨC ĐỘ THÂN MẬT & THỎA THUẬN NGOÀI TRUYỆN
-- Mức độ thân mật (/nsfw đậm|nhẹ|tắt), sắc thái (/mood), độ dài (/length) và mọi dặn dò ngoài truyện.`,
+====================================================================
+- Mức độ thân mật đang chọn (\`/nsfw đậm\`, \`/nsfw nhẹ\` hay \`/nsfw tắt\`).
+- Sắc thái yêu thích (\`/mood\`), độ dài lượt (\`/length 1|2|3\`).
+- Mọi lưu ý riêng ngoài truyện (OOC) mà người chơi từng dặn dò cần tiếp tục giữ nguyên.`,
 
   chuyenSinhPart2: `(OOC: NỐI MẠCH TỪ PHÒNG CHAT TRƯỚC — KHÔNG KHỞI ĐỘNG LẠI TỪ ĐẦU)
 
